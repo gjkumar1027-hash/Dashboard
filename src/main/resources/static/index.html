@@ -1,17 +1,35 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html>
 <head>
-  <meta charset="UTF-8">
-  <title>Dashboard</title>
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-  <link rel="stylesheet" href="assets/styles.css">
+  <meta charset="utf-8">
+  <title>CIB Client 360 - Hackathon</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    body { font-family: Arial, sans-serif; padding: 16px; }
+    .grid { display:grid; grid-template-columns: 300px 1fr; gap:16px; }
+    .card { border:1px solid #ddd; padding:12px; border-radius:6px; }
+    pre { background:#f7f7f7; padding:8px; border-radius:4px; }
+  </style>
 </head>
 <body>
-  <h1>Dashboard</h1>
-  <input type="text" id="search" placeholder="Search...">
-  <button onclick="loadData()">Search</button>
-  <table id="dataTable"></table>
-  <canvas id="summaryChart" width="400" height="200"></canvas>
-  <script src="assets/app.js"></script>
+  <h1>CIB Client 360 - Hackathon</h1>
+  <div class="grid">
+    <div>
+      <div class="card">
+        <h3>Clients</h3>
+        <ul id="clientList"></ul>
+      </div>
+    </div>
+    <div>
+      <div class="card">
+        <h3 id="title">Select a client</h3>
+        <div id="summary"></div>
+        <h4>Commentary</h4>
+        <pre id="commentary">-</pre>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
 </body>
 </html>
